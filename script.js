@@ -10,6 +10,7 @@ const musicBtn = document.getElementById("musicBtn");
 const musicSection = document.querySelector(".musicvid");
 const musicCloseBtn = document.getElementById("musicCloseBtn");
 
+
 aboutBtn.addEventListener("click", (e)=>{
     e.preventDefault();
     aboutSection.classList.add("active");
