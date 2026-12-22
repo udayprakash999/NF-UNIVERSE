@@ -92,10 +92,10 @@ body {
   transform: translateX(100%);
   transition: transform 0.8s ease;
 }
-.about.active {
+.about.active , .album.active{
   transform: translateX(0);
 }
-#closeBtn {
+#closeBtn, #albumCloseBtn {
   padding: 0.5rem;
   position: absolute;
   right: 0;
@@ -105,7 +105,7 @@ body {
   color: #cacaca;
   font-size: 2rem;
 }
-#closeBtn:hover {
+#closeBtn:hover, #albumCloseBtn:hover {
   color: rgb(170, 2, 2);
   cursor: pointer;
 }
@@ -173,4 +173,15 @@ body {
 .about-content button a {
   text-decoration: none;
   color: rgba(128, 255, 0, 0.425);
+}
+.album{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 11;
+    transform: translateX(100%);
+    transition: transform 0.8s ease;
+    background: palegreen;
 }
