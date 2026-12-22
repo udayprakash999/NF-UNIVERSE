@@ -44,7 +44,7 @@
 # What I Learned
 
 - structuring a multi-section website using html
-- using css flexox and grid to create attractive layout
+- using css flexbox and grid to create attractive layout
 - implementing attractive hover effects
 
 # AI Usage
