@@ -73,6 +73,22 @@ body {
 
   background: #cacaca;
 }
+.logo{
+  width: 20%;
+  height: 20%;
+  position: absolute;
+  z-index: 15;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.logo img{
+  width: 150px;
+  height: 150px;
+  aspect-ratio: contain;
+}
 .social-links {
   width: 20%;
   height: 10%;
