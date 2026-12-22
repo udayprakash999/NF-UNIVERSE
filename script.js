@@ -10,6 +10,9 @@ const musicBtn = document.getElementById("musicBtn");
 const musicSection = document.querySelector(".musicvid");
 const musicCloseBtn = document.getElementById("musicCloseBtn");
 
+const galleryBtn = document.getElementById("galleryBtn");
+const gallerySection = document.querySelector(".gallery");
+const galleryCloseBtn = document.getElementById("galleryCloseBtn");
 
 aboutBtn.addEventListener("click", (e)=>{
     e.preventDefault();
@@ -38,4 +41,14 @@ musicBtn.addEventListener("click", (e)=>{
 
 musicCloseBtn.addEventListener("click", ()=>{
     musicSection.classList.remove("active");
+});
+
+galleryBtn.addEventListener("click", (e)=>{
+    e.preventDefault();
+    gallerySection.classList.remove("active");
+    gallerySection.classList.add("active");
+});
+
+galleryCloseBtn.addEventListener("click", ()=>{
+    gallerySection.classList.remove("active");
 });
