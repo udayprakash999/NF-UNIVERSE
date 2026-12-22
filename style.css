@@ -181,7 +181,56 @@ body {
     width: 100%;
     height: 100vh;
     z-index: 11;
+
     transform: translateX(100%);
     transition: transform 0.8s ease;
-    background: palegreen;
+      background: linear-gradient(
+    to bottom,
+    rgba(2, 19, 5, 0.9),
+    rgba(12, 1, 1, 0.992)
+  );
+
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+.album-container{
+    margin-top: 2rem ;
+    width: 95%;
+    height: auto;
+    margin-left: 2rem;
+}
+.album-container h2{
+    color: #cacaca;
+    font-size: 3rem;
+    margin: 2rem 0;
+}
+.album-box{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 2rem;
+    padding: 2rem 0;
+}
+.album-card{
+    width: 100%;
+    color: #cacaca;
+    cursor: pointer;
+}
+.album-card img{
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.4s ease;
+}
+.album-card:hover img{
+    transform: scale(1.05);
+    filter: brightness(0.7);
+}
+.album-card h3{
+    font-size: 1.2rem;
+    margin-top: 1rem;
+}
+.album-card p{
+    color: #999;
+    margin-top: 0.5rem;
 }
